@@ -1,8 +1,8 @@
 # 💻 Tech Learning Archive
 
-[![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=YOUR_GITHUB_URL&count_bg=%2379C83D&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false)](https://hits.seeyoufarm.com)
-![GitHub last commit](https://img.shields.io/github/last-commit/xxxibgdragon/YOUR_REPO)
-![GitHub repo size](https://img.shields.io/github/repo-size/xxxibgdragon/YOUR_REPO)
+[![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fideonq%2Fstudy_blog.github.io&count_bg=%2379C83D&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false)](https://hits.seeyoufarm.com)
+![GitHub last commit](https://img.shields.io/github/last-commit/ideonq/study_blog.github.io)
+![GitHub repo size](https://img.shields.io/github/repo-size/ideonq/study_blog.github.io)
 
 > 대학에서 배우는 컴퓨터공학 지식과 기술을 기록하는 저장소입니다.
 
@@ -93,8 +93,8 @@ https://ideonq.github.io/study_blog.github.io/
 
 ## 📊 GitHub Stats
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=xxxibgdragon&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=xxxibgdragon&layout=compact&theme=radical)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=ideonq&show_icons=true&theme=radical)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ideonq&layout=compact&theme=radical)
 
 ## ✍️ 최근 게시글
 
